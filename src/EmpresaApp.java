@@ -1,4 +1,5 @@
 import com.rrhh.personas.Empleado;
+import com.rrhh.personas.Gerente;
 
 public class EmpresaApp {
     public static void main(String[] args) {
